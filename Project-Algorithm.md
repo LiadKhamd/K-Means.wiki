@@ -6,4 +6,10 @@
 # Algorithm
 1. MASTER process reads the data from "input.txt" file.
 2. MASTER process sends an equal number of points to each process.
-3. Each process finds the current position of each point. - **CUDA** 
+3. Each process finds the current position of each point - **CUDA** 
+```
+xi(t) = xi + t*vxi
+yi(t) = yi + t*vyi
+zi(t) = zi + t*vzi
+```
+4. Find the shortest cluster - **CUDA** 
