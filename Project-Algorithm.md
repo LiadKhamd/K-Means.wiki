@@ -15,13 +15,24 @@ zi(t) = zi + t*vzi
 ```
 5. Find the shortest cluster - **OMP** 
 ```
-Each process do it's own increased points:
-Parallel for i to number of points - Calculate the distance of each point to k clusters points.
-Parallel for i to k - Find the shortest distance between the k distance.
+Each process do:
+
+  Parallel for i to number of points:
+    Each thread do for i to k - Find the shortest distance between the k distance.
+    The shortest point (k) set in the point.cluster (k id)
+
 ```
 6. Recalculate the cluster centers - **OMP**
-'''
-Each process do it's own increased points:
-Parallel for i to k - Sum of (x,y,z) the distance of each point to k point.
-Parallel for i to k - Find the shortest distance between the k distance.
-'''
+```
+Each process do:
+
+I. Parallel for i to number of points:
+     Each thread do for i to k:
+       Sum the x, y, z of each point in the same cluster.
+       Count the number of point by point.cluster as a counter.
+
+II. Parallel for i to k:
+     Each thread do for i to number of thread:
+       Sum the x, y, z and point.cluster (as a counter of number in this cluster).
+
+```
