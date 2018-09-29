@@ -7,13 +7,14 @@
 1. MASTER process reads the data from "input.txt" file.
 2. MASTER process broadcast k - **MPI**
 3. MASTER process sends an equal number of points to each process - **MPI**
-4. Each process finds the current position of each point (dt) - **CUDA**
+4. MASTER process send dt - **MPI**
+5. Each process finds the current position of each own points (dt) - **CUDA**
 ```
 xi(t) = xi + t*vxi
 yi(t) = yi + t*vyi
 zi(t) = zi + t*vzi
 ```
-5. Find the shortest cluster - **OMP** 
+6. Find the shortest cluster - **OMP** 
 ```
 All the processes do:
 
@@ -22,7 +23,7 @@ All the processes do:
     The shortest point (k) set in the point.cluster (k id)
 
 ```
-6. Recalculate the clusters centers - **MPI & OMP**
+7. Recalculate the clusters centers - **MPI & OMP**
 ```
 Each process do:
 
