@@ -22,7 +22,7 @@ All the processes do:
     The shortest point (k) set in the point.cluster (k id)
 
 ```
-6. Recalculate the cluster centers - **MPI & OMP**
+6. Recalculate the clusters centers - **MPI & OMP**
 ```
 Each process do:
 
