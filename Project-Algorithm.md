@@ -5,8 +5,8 @@
 
 # Algorithm
 1. MASTER process reads the data from "input.txt" file.
-2. MASTER process broadcast k. - **MPI**
-3. MASTER process sends an equal number of points to each process. - **MPI**
+2. MASTER process broadcast k - **MPI**
+3. MASTER process sends an equal number of points to each process - **MPI**
 4. Each process finds the current position of each point (dt) - **CUDA**
 ```
 xi(t) = xi + t*vxi
