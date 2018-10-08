@@ -67,7 +67,7 @@ x2   y2   z2
 
 x3   y3   z3
 
-x4   y`4   z4
+x4   y4   z4
 
 ```
 For example, in case K = 4:
@@ -82,7 +82,7 @@ Centers of the clusters:
 
 33.56     -23       -1.3
 
-14.1      98`    14.9
+14.1      98    14.9
 ```
 
 ## Requirements
